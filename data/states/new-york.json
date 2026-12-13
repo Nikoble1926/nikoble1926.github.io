@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-10-07",
+  "last_updated": "2026-12-13",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -10,8 +10,8 @@
   },
   "state": "New York",
   "slug": "new-york",
-  "status": "Passed — not yet sent to the Governor",
-  "status_badge_verbatim": "Passed — not yet sent to the Governor",
+  "status": "Passed — delivered to the Governor",
+  "status_badge_verbatim": "Passed — delivered to the Governor",
   "avg_rate_cents": 25,
   "main_utilities": [
     "Con Edison",
@@ -19,7 +19,7 @@
     "NYSEG"
   ],
   "page_url": "https://pluginsolarhub.org/state-legality/new-york/",
-  "last_reviewed": "2026-10-07",
+  "last_reviewed": "2026-12-13",
   "legislation": {
     "bill": "A.9111C / S.8512C (Solar Up Now NY Act, promoted as the SUNNY Act)",
     "status": "passed_awaiting_governor",
@@ -29,7 +29,7 @@
     "cert_required": "Accredited testing laboratory (e.g. UL); state fire code compliance",
     "signed_by": null,
     "source_url": "https://nyassembly.gov/leg/?Actions=Y&Memo=Y&Summary=Y&Text=Y&bn=A09111&term=2025",
-    "notes": "A9111C / S8512C. The bill limits a device to 'supplying a maximum aggregate continuous AC INVERTER NAMEPLATE OUTPUT of not more than one thousand two hundred watts TO THE UTILITY ELECTRIC GRID'. Passed both chambers; no delivery to the Governor recorded as at 1 August 2026. Takes effect on the ninetieth day after becoming law. Re-read on 7 October 2026 from the New York State Senate legislation record: passed both chambers (A9111C, 28 May 2026); not yet delivered to the Governor as of 7 October 2026. S8512C was substituted by A9111C on 28 May 2026. New York Constitution, Art. IV §7, read 7 October 2026 at https://www.nysenate.gov/legislation/laws/CNS/A4S7 (most recent revision 2014-09-22), quoted without interpretation: \"If any bill shall not be returned by the governor within ten days (Sundays excepted) after it shall have been presented to him or her, the same shall be a law in like manner as if he or she had signed it, unless the legislature shall, by their adjournment, prevent its return, in which case it shall not become a law without the approval of the governor.\" \"No bill shall become a law after the final adjournment of the legislature, unless approved by the governor within thirty days after such adjournment.\"",
+    "notes": "A9111C / S8512C. The bill limits a device to 'supplying a maximum aggregate continuous AC INVERTER NAMEPLATE OUTPUT of not more than one thousand two hundred watts TO THE UTILITY ELECTRIC GRID'. Passed both chambers; no delivery to the Governor recorded as at 1 August 2026. Takes effect on the ninetieth day after becoming law. Re-read on 7 October 2026 from the New York State Senate legislation record: passed both chambers (A9111C, 28 May 2026); not yet delivered to the Governor as of 7 October 2026. S8512C was substituted by A9111C on 28 May 2026. New York Constitution, Art. IV §7, read 7 October 2026 at https://www.nysenate.gov/legislation/laws/CNS/A4S7 (most recent revision 2014-09-22), quoted without interpretation: \"If any bill shall not be returned by the governor within ten days (Sundays excepted) after it shall have been presented to him or her, the same shall be a law in like manner as if he or she had signed it, unless the legislature shall, by their adjournment, prevent its return, in which case it shall not become a law without the approval of the governor.\" \"No bill shall become a law after the final adjournment of the legislature, unless approved by the governor within thirty days after such adjournment.\" Re-read on 13 December 2026 from the New York State Assembly and Senate bill records: the last action is \"delivered to governor\" on 12/08/2026 (8 December 2026); no later action recorded.",
     "short_title_verbatim": "Solar Up Now NY Act",
     "effective_rule": "ninetieth day after it becomes law",
     "source_url_type": "primary - full action history, New York State Assembly",

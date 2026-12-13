@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-10-07",
+  "last_updated": "2026-12-13",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -237,7 +237,7 @@
     {
       "slug": "new-york",
       "state": "New York",
-      "status": "Passed — not yet sent to the Governor",
+      "status": "Passed — delivered to the Governor",
       "page_url": "https://pluginsolarhub.org/state-legality/new-york/",
       "file": "/data/states/new-york.json"
     },
