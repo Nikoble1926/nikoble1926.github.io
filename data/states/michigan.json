@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-08-23",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -18,7 +18,7 @@
     "Consumers Energy"
   ],
   "page_url": "https://pluginsolarhub.org/state-legality/michigan/",
-  "last_reviewed": "2026-08-23",
+  "last_reviewed": "2026-12-14",
   "legislation": {
     "bill": "HB 5764",
     "status": "in_committee",
@@ -28,7 +28,7 @@
     "cert_required": null,
     "signed_by": null,
     "source_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5764",
-    "notes": "Amends 2008 PA 295 by adding sec. 115 on small portable solar generation devices. Introduced by Rep. Will Snyder 19 March 2026, read a first time and referred to the House Committee on Energy; 15 sponsors from both parties. Last recorded action 14 April 2026. Not reported out of committee. Verified against legislature.mi.gov on 23 August 2026."
+    "notes": "Amends 2008 PA 295 by adding sec. 115 on small portable solar generation devices. Introduced by Rep. Will Snyder 19 March 2026, read a first time and referred to the House Committee on Energy; 15 sponsors from both parties. Last recorded action 14 April 2026. Not reported out of committee. Verified against legislature.mi.gov on 23 August 2026. Re-verified against legislature.mi.gov on 14 December 2026: referred to the Committee on Energy on 19 March 2026; the 14 April 2026 entry is the electronic reproduction of the bill; no later action."
   },
   "source_file": "/data/plug-in-solar-laws.json"
 }

@@ -2,7 +2,7 @@
 
 > Independent reviews, savings tools, and plain-English guides for plug-in / balcony solar in the United States. We track 50-state legality, vet kits and accessories, and publish a free machine-readable dataset of plug-in solar laws for developers and AI agents.
 
-Updated as bills move; legality dataset last verified 2026-06-14.
+Updated as bills move; legality dataset last updated 2026-12-14.
 
 ## Data
 

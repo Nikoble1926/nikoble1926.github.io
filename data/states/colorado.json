@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-07-02",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -17,7 +17,7 @@
     "Xcel Energy"
   ],
   "page_url": "https://pluginsolarhub.org/state-legality/colorado/",
-  "last_reviewed": "2026-08-01",
+  "last_reviewed": "2026-12-14",
   "legislation": {
     "bill": "HB26-1007",
     "status": "signed",
@@ -27,7 +27,7 @@
     "cert_required": "Safety standards established by the law; meter-collar adapters allowed",
     "signed_by": "Gov. Jared Polis",
     "source_url": "https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download",
-    "notes": "Highest U.S. plug-in cap: 1,920 W of output to the electric grid per address, per the definition at 40-2-140(1)(e)(I). A device of 391 W or less is additionally exempt under 40-2-140(5). Delayed to 1 January 2027: (6) sale of a device above 391 W that is not UL labelled and listed is prohibited; (7) covenants unreasonably prohibiting a device are void and a property owner may impose reasonable restrictions.",
+    "notes": "Highest U.S. plug-in cap: 1,920 W of output to the electric grid per address, per the definition at 40-2-140(1)(e)(I). A device of 391 W or less is additionally exempt under 40-2-140(5). Delayed to 1 January 2027: (6) sale of a device above 391 W that is not UL labelled and listed is prohibited; (7) covenants unreasonably prohibiting a device are void and a property owner may impose reasonable restrictions. Re-verified against leg.colorado.gov on 14 December 2026: no change in status.",
     "effective_note": "SECTION 6 of the act: takes effect ninety days after final adjournment, stated in the act as 12 August 2026. Subsections 40-2-140(6) and (7) are delayed to 1 January 2027 - see notes. A richer structure for the delayed provisions and the 391 W tier is proposed but not yet applied.",
     "source_url_type": "primary - chaptered text, Colorado session laws Chapter 127",
     "verified_against_primary": {

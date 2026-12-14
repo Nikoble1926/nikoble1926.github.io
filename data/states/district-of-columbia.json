@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-08-19",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -10,22 +10,22 @@
   },
   "state": "District of Columbia",
   "slug": "district-of-columbia",
-  "status": "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) is under Council review and, as introduced, sets no power cap",
-  "status_badge_verbatim": "Bill pending — not law",
+  "status": "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) passed the Council on final reading on 2026-12-01, covers a portable device of up to 1,200 W AC, and is not law until Mayoral approval and congressional review",
+  "status_badge_verbatim": "Passed Council — not yet law",
   "avg_rate_cents": null,
   "main_utilities": [],
   "page_url": "https://pluginsolarhub.org/state-legality/district-of-columbia/",
-  "last_reviewed": "2026-08-19",
+  "last_reviewed": "2026-12-14",
   "legislation": {
     "bill": "B26-0602 (GRID Amendment Act of 2026)",
-    "status": "in_council_review",
-    "date": "2026-02-24",
+    "status": "passed_council_awaiting_mayor",
+    "date": "2026-12-01",
     "effective": null,
-    "max_watts": null,
-    "cert_required": "National Electrical Code + Underwriters Laboratories or equivalent nationally recognized testing laboratory",
+    "max_watts": 1200,
+    "cert_required": "National Electrical Code + certification by a Nationally Recognized Testing Laboratory",
     "signed_by": null,
     "source_url": "https://lims.dccouncil.gov/Legislation/B26-0602",
-    "notes": "Introduced 24 February 2026 by Councilmember Allen with Frumin, Lewis George, Nadeau, Parker, Pinto and R. White. Referred to the Committee on Transportation and the Environment 3 March 2026; public hearing 26 March 2026. Adds a new subsection defining a portable solar generation device and exempting it from interconnection and net-metering requirements unless the owner opts in; the Electric Company may not require approval, a fee, or extra controls, and is not liable. The device must meet the most recent National Electrical Code, be certified by UL or an equivalent nationally recognized testing laboratory, and include an anti-islanding feature. As introduced the bill sets no power cap - no wattage limit appears in the provision. Status: Under Council Review, no vote recorded. Verified against lims.dccouncil.gov on 19 August 2026."
+    "notes": "Introduced 24 February 2026 by Councilmember Allen with Frumin, Lewis George, Nadeau, Parker, Pinto and R. White. Referred to the Committee on Transportation and the Environment 3 March 2026; public hearing 26 March 2026. Adds a new subsection defining a portable solar generation device and exempting it from interconnection and net-metering requirements unless the owner opts in; the Electric Company may not require approval, a fee, or extra controls, and is not liable. The device must meet the most recent National Electrical Code, be certified by UL or an equivalent nationally recognized testing laboratory, and include an anti-islanding feature. As introduced the bill sets no power cap - no wattage limit appears in the provision. Status: Under Council Review, no vote recorded. Verified against lims.dccouncil.gov on 19 August 2026. Update 14 December 2026: passed on first reading 10 November 2026 and on final reading 1 December 2026 (enrolled text). As passed it defines a portable distributed generation device as one that generates up to 1,200 watts of AC electricity; a device of not more than 391 watts is exempt from listing provisions that would require building alterations; a residential property owner may not prohibit a tenant from installing one (reasonable restrictions allowed, 14 days notice). Takes effect after approval by the Mayor and a 30-day period of congressional review; passed subject to appropriations. No Mayoral action recorded on lims.dccouncil.gov on 14 December 2026."
   },
   "source_file": "/data/plug-in-solar-laws.json"
 }

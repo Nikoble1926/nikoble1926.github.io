@@ -1,6 +1,6 @@
 {
     "schema_version":  "1.0",
-    "last_updated":  "2026-12-13",
+    "last_updated":  "2026-12-14",
     "source":  "https://pluginsolarhub.org/state-legality/",
     "disclaimer":  "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
     "license":  {
@@ -106,7 +106,7 @@
                                               "Xcel Energy"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/colorado/",
-                       "last_reviewed":  "2026-08-01",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                                "bill":  "HB26-1007",
                                                "status":  "signed",
@@ -116,7 +116,7 @@
                                                "cert_required":  "Safety standards established by the law; meter-collar adapters allowed",
                                                "signed_by":  "Gov. Jared Polis",
                                                "source_url":  "https://leg.colorado.gov/laws/session-laws/HB26-1007/127/download",
-                                               "notes":  "Highest U.S. plug-in cap: 1,920 W of output to the electric grid per address, per the definition at 40-2-140(1)(e)(I). A device of 391 W or less is additionally exempt under 40-2-140(5). Delayed to 1 January 2027: (6) sale of a device above 391 W that is not UL labelled and listed is prohibited; (7) covenants unreasonably prohibiting a device are void and a property owner may impose reasonable restrictions.",
+                                               "notes":  "Highest U.S. plug-in cap: 1,920 W of output to the electric grid per address, per the definition at 40-2-140(1)(e)(I). A device of 391 W or less is additionally exempt under 40-2-140(5). Delayed to 1 January 2027: (6) sale of a device above 391 W that is not UL labelled and listed is prohibited; (7) covenants unreasonably prohibiting a device are void and a property owner may impose reasonable restrictions. Re-verified against leg.colorado.gov on 14 December 2026: no change in status.",
                                                "effective_delayed":  [
                                                    {
                                                        "date":  "2027-01-01",
@@ -450,7 +450,7 @@
 
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/massachusetts/",
-                       "last_reviewed":  "2026-08-18",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                            "bill":  "H.5175 (Senate engrossed text S.3166; Senate Ways and Means draft S.3143)",
                                            "status":  "in_conference_committee",
@@ -460,7 +460,7 @@
                                            "cert_required":  null,
                                            "signed_by":  null,
                                            "source_url":  "https://malegislature.gov/Bills/194/H5175",
-                                           "notes":  "House passed H.5175 on 26 February 2026, 128-27, Roll Call No. 141. Senate struck the text and substituted S.3143 on 1 July 2026, reprinted as S.3166, and passed it 32-8, Roll Call #205. House non-concurred on 16 July 2026; conference committee appointed the same day, Cusack-Michlewitz-Jones for the House and Barrett-Creem-Tarr for the Senate. No action since. The Legislature's own full-text search returns S.3166 as the only document in the 194th General Court containing the phrase 'plug-in solar', so the plug-in solar language sits in the Senate version that the House has not accepted. The section itself has not been read; no wattage limit or certification standard is recorded here. Verified against malegislature.gov on 18 August 2026."
+                                           "notes":  "House passed H.5175 on 26 February 2026, 128-27, Roll Call No. 141. Senate struck the text and substituted S.3143 on 1 July 2026, reprinted as S.3166, and passed it 32-8, Roll Call #205. House non-concurred on 16 July 2026; conference committee appointed the same day, Cusack-Michlewitz-Jones for the House and Barrett-Creem-Tarr for the Senate. No action since. The Legislature's own full-text search returns S.3166 as the only document in the 194th General Court containing the phrase 'plug-in solar', so the plug-in solar language sits in the Senate version that the House has not accepted. The section itself has not been read; no wattage limit or certification standard is recorded here. Verified against malegislature.gov on 18 August 2026. Re-verified against malegislature.gov on 14 December 2026: no change in status."
                                        }
                    },
                    {
@@ -474,7 +474,7 @@
                                               "Consumers Energy"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/michigan/",
-                       "last_reviewed":  "2026-08-23",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                            "bill":  "HB 5764",
                                            "status":  "in_committee",
@@ -484,7 +484,7 @@
                                            "cert_required":  null,
                                            "signed_by":  null,
                                            "source_url":  "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5764",
-                                           "notes":  "Amends 2008 PA 295 by adding sec. 115 on small portable solar generation devices. Introduced by Rep. Will Snyder 19 March 2026, read a first time and referred to the House Committee on Energy; 15 sponsors from both parties. Last recorded action 14 April 2026. Not reported out of committee. Verified against legislature.mi.gov on 23 August 2026."
+                                           "notes":  "Amends 2008 PA 295 by adding sec. 115 on small portable solar generation devices. Introduced by Rep. Will Snyder 19 March 2026, read a first time and referred to the House Committee on Energy; 15 sponsors from both parties. Last recorded action 14 April 2026. Not reported out of committee. Verified against legislature.mi.gov on 23 August 2026. Re-verified against legislature.mi.gov on 14 December 2026: referred to the Committee on Energy on 19 March 2026; the 14 April 2026 entry is the electronic reproduction of the bill; no later action."
                                        }
                    },
                    {
@@ -555,14 +555,14 @@
                    {
                        "state":  "Nevada",
                        "slug":  "nevada",
-                       "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
+                       "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-12",
                        "status_badge_verbatim":  "Gray area - check utility",
                        "avg_rate_cents":  15,
                        "main_utilities":  [
                                               "NV Energy"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/nevada/",
-                       "last_reviewed":  "2026-06-14",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  null
                    },
                    {
@@ -699,15 +699,25 @@
                    {
                        "state":  "North Carolina",
                        "slug":  "north-carolina",
-                       "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
+                       "status":  "general interconnection rules apply; no plug-in-specific statute; H1129 (Balcony Solar.) filed 2026-04-29 and referred to the House Rules Committee 2026-04-30 (not law)",
                        "status_badge_verbatim":  "Gray area",
                        "avg_rate_cents":  14,
                        "main_utilities":  [
                                               "Duke Energy"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/north-carolina/",
-                       "last_reviewed":  "2026-06-14",
-                       "legislation":  null
+                       "last_reviewed":  "2026-12-14",
+                       "legislation":  {
+                                           "bill":  "H1129 (Balcony Solar.)",
+                                           "status":  "referred_to_committee",
+                                           "date":  "2026-04-30",
+                                           "effective":  null,
+                                           "max_watts":  1200,
+                                           "cert_required":  "North Carolina Electrical Code + Underwriters Laboratories or equivalent nationally recognized testing laboratory",
+                                           "signed_by":  null,
+                                           "source_url":  "https://www.ncleg.gov/BillLookUp/2025/H1129",
+                                           "notes":  "Filed 29 April 2026 by Representatives Cook, Harrison, Cervania and Rubin (primary sponsors); passed first reading and referred to the House Committee on Rules, Calendar, and Operations 30 April 2026; no later action. As filed (Edition 1) it defines a portable solar energy generation device as limited to not more than 1.2 kilowatts and connected through a standard 120-volt outlet; requires the North Carolina Electrical Code, certification by Underwriters Laboratories or an equivalent nationally recognized testing laboratory, a feature preventing it from energizing the building during an outage, and customer notice to the utility at least 15 days before operation; bars interconnection agreements, approval, fees and extra controls; covers tenants of landlords with more than four rental dwellings (7 days notice). Verified against ncleg.gov on 14 December 2026. An earlier version of this record said no bill was in the record on 14 June 2026; that was wrong."
+                                       }
                    },
                    {
                        "state":  "North Dakota",
@@ -732,7 +742,7 @@
                                               "FirstEnergy"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/ohio/",
-                       "last_reviewed":  "2026-08-23",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                            "bill":  "HB 755",
                                            "status":  "in_committee",
@@ -742,7 +752,7 @@
                                            "cert_required":  null,
                                            "signed_by":  null,
                                            "source_url":  "https://www.legislature.ohio.gov/legislation/136/hb755",
-                                           "notes":  "Regards portable solar generation devices; amends 4928.01 and enacts 4928.74, 4928.741 and 4928.742. Primary sponsors Tristan Rader and Chris Glassburn. The official tracker shows Introduced In House and In House Committee (House Energy Committee) completed; Reported By Committee not reached. Secondary coverage describing it as in the Senate Energy Committee is not supported by the official page. Verified against legislature.ohio.gov on 23 August 2026."
+                                           "notes":  "Regards portable solar generation devices; amends 4928.01 and enacts 4928.74, 4928.741 and 4928.742. Primary sponsors Tristan Rader and Chris Glassburn. The official tracker shows Introduced In House and In House Committee (House Energy Committee) completed; Reported By Committee not reached. Secondary coverage describing it as in the Senate Energy Committee is not supported by the official page. Verified against legislature.ohio.gov on 23 August 2026. Re-verified against legislature.ohio.gov on 14 December 2026: no change in status."
                                        }
                    },
                    {
@@ -781,7 +791,7 @@
 
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/pennsylvania/",
-                       "last_reviewed":  "2026-08-18",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                            "bill":  "HB 1971",
                                            "status":  "referred_to_committee",
@@ -791,7 +801,7 @@
                                            "cert_required":  null,
                                            "signed_by":  null,
                                            "source_url":  "https://www.palegis.us/legislation/bills/2025/hb1971",
-                                           "notes":  "Introduced by Rep. Chris Pielli, D-156, with 38 co-sponsors. Sponsorship memo titled 'Reducing Barriers to Plug-In Solar'. Amends Title 66 (Public Utilities) to provide definitions and provisions for portable solar. Referred to the House Energy Committee on 28 October 2025, printer's number 2530. That remains the last recorded action; no votes and no committee meetings. Verified against palegis.us on 18 August 2026."
+                                           "notes":  "Introduced by Rep. Chris Pielli, D-156, with 38 co-sponsors. Sponsorship memo titled 'Reducing Barriers to Plug-In Solar'. Amends Title 66 (Public Utilities) to provide definitions and provisions for portable solar. Referred to the House Energy Committee on 28 October 2025, printer's number 2530. That remains the last recorded action; no votes and no committee meetings. Verified against palegis.us on 18 August 2026. Re-verified against palegis.us on 14 December 2026: no change in status."
                                        }
                    },
                    {
@@ -1055,24 +1065,24 @@
                    {
                        "state":  "District of Columbia",
                        "slug":  "district-of-columbia",
-                       "status":  "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) is under Council review and, as introduced, sets no power cap",
-                       "status_badge_verbatim":  "Bill pending — not law",
+                       "status":  "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) passed the Council on final reading on 2026-12-01, covers a portable device of up to 1,200 W AC, and is not law until Mayoral approval and congressional review",
+                       "status_badge_verbatim":  "Passed Council — not yet law",
                        "avg_rate_cents":  null,
                        "main_utilities":  [
 
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/district-of-columbia/",
-                       "last_reviewed":  "2026-08-19",
+                       "last_reviewed":  "2026-12-14",
                        "legislation":  {
                                            "bill":  "B26-0602 (GRID Amendment Act of 2026)",
-                                           "status":  "in_council_review",
-                                           "date":  "2026-02-24",
+                                           "status":  "passed_council_awaiting_mayor",
+                                           "date":  "2026-12-01",
                                            "effective":  null,
-                                           "max_watts":  null,
-                                           "cert_required":  "National Electrical Code + Underwriters Laboratories or equivalent nationally recognized testing laboratory",
+                                           "max_watts":  1200,
+                                           "cert_required":  "National Electrical Code + certification by a Nationally Recognized Testing Laboratory",
                                            "signed_by":  null,
                                            "source_url":  "https://lims.dccouncil.gov/Legislation/B26-0602",
-                                           "notes":  "Introduced 24 February 2026 by Councilmember Allen with Frumin, Lewis George, Nadeau, Parker, Pinto and R. White. Referred to the Committee on Transportation and the Environment 3 March 2026; public hearing 26 March 2026. Adds a new subsection defining a portable solar generation device and exempting it from interconnection and net-metering requirements unless the owner opts in; the Electric Company may not require approval, a fee, or extra controls, and is not liable. The device must meet the most recent National Electrical Code, be certified by UL or an equivalent nationally recognized testing laboratory, and include an anti-islanding feature. As introduced the bill sets no power cap - no wattage limit appears in the provision. Status: Under Council Review, no vote recorded. Verified against lims.dccouncil.gov on 19 August 2026."
+                                           "notes":  "Introduced 24 February 2026 by Councilmember Allen with Frumin, Lewis George, Nadeau, Parker, Pinto and R. White. Referred to the Committee on Transportation and the Environment 3 March 2026; public hearing 26 March 2026. Adds a new subsection defining a portable solar generation device and exempting it from interconnection and net-metering requirements unless the owner opts in; the Electric Company may not require approval, a fee, or extra controls, and is not liable. The device must meet the most recent National Electrical Code, be certified by UL or an equivalent nationally recognized testing laboratory, and include an anti-islanding feature. As introduced the bill sets no power cap - no wattage limit appears in the provision. Status: Under Council Review, no vote recorded. Verified against lims.dccouncil.gov on 19 August 2026. Update 14 December 2026: passed on first reading 10 November 2026 and on final reading 1 December 2026 (enrolled text). As passed it defines a portable distributed generation device as one that generates up to 1,200 watts of AC electricity; a device of not more than 391 watts is exempt from listing provisions that would require building alterations; a residential property owner may not prohibit a tenant from installing one (reasonable restrictions allowed, 14 days notice). Takes effect after approval by the Mayor and a 30-day period of congressional review; passed subject to appropriations. No Mayoral action recorded on lims.dccouncil.gov on 14 December 2026."
                                        }
                    }
                ]

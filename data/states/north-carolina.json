@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-07-02",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -10,14 +10,24 @@
   },
   "state": "North Carolina",
   "slug": "north-carolina",
-  "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
+  "status": "general interconnection rules apply; no plug-in-specific statute; H1129 (Balcony Solar.) filed 2026-04-29 and referred to the House Rules Committee 2026-04-30 (not law)",
   "status_badge_verbatim": "Gray area",
   "avg_rate_cents": 14,
   "main_utilities": [
     "Duke Energy"
   ],
   "page_url": "https://pluginsolarhub.org/state-legality/north-carolina/",
-  "last_reviewed": "2026-06-14",
-  "legislation": null,
+  "last_reviewed": "2026-12-14",
+  "legislation": {
+    "bill": "H1129 (Balcony Solar.)",
+    "status": "referred_to_committee",
+    "date": "2026-04-30",
+    "effective": null,
+    "max_watts": 1200,
+    "cert_required": "North Carolina Electrical Code + Underwriters Laboratories or equivalent nationally recognized testing laboratory",
+    "signed_by": null,
+    "source_url": "https://www.ncleg.gov/BillLookUp/2025/H1129",
+    "notes": "Filed 29 April 2026 by Representatives Cook, Harrison, Cervania and Rubin (primary sponsors); passed first reading and referred to the House Committee on Rules, Calendar, and Operations 30 April 2026; no later action. As filed (Edition 1) it defines a portable solar energy generation device as limited to not more than 1.2 kilowatts and connected through a standard 120-volt outlet; requires the North Carolina Electrical Code, certification by Underwriters Laboratories or an equivalent nationally recognized testing laboratory, a feature preventing it from energizing the building during an outage, and customer notice to the utility at least 15 days before operation; bars interconnection agreements, approval, fees and extra controls; covers tenants of landlords with more than four rental dwellings (7 days notice). Verified against ncleg.gov on 14 December 2026. An earlier version of this record said no bill was in the record on 14 June 2026; that was wrong."
+  },
   "source_file": "/data/plug-in-solar-laws.json"
 }

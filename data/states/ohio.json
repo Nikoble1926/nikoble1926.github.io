@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-08-23",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -17,7 +17,7 @@
     "FirstEnergy"
   ],
   "page_url": "https://pluginsolarhub.org/state-legality/ohio/",
-  "last_reviewed": "2026-08-23",
+  "last_reviewed": "2026-12-14",
   "legislation": {
     "bill": "HB 755",
     "status": "in_committee",
@@ -27,7 +27,7 @@
     "cert_required": null,
     "signed_by": null,
     "source_url": "https://www.legislature.ohio.gov/legislation/136/hb755",
-    "notes": "Regards portable solar generation devices; amends 4928.01 and enacts 4928.74, 4928.741 and 4928.742. Primary sponsors Tristan Rader and Chris Glassburn. The official tracker shows Introduced In House and In House Committee (House Energy Committee) completed; Reported By Committee not reached. Secondary coverage describing it as in the Senate Energy Committee is not supported by the official page. Verified against legislature.ohio.gov on 23 August 2026."
+    "notes": "Regards portable solar generation devices; amends 4928.01 and enacts 4928.74, 4928.741 and 4928.742. Primary sponsors Tristan Rader and Chris Glassburn. The official tracker shows Introduced In House and In House Committee (House Energy Committee) completed; Reported By Committee not reached. Secondary coverage describing it as in the Senate Energy Committee is not supported by the official page. Verified against legislature.ohio.gov on 23 August 2026. Re-verified against legislature.ohio.gov on 14 December 2026: no change in status."
   },
   "source_file": "/data/plug-in-solar-laws.json"
 }

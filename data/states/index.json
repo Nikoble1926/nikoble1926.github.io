@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -69,7 +69,7 @@
     {
       "slug": "district-of-columbia",
       "state": "District of Columbia",
-      "status": "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) is under Council review and, as introduced, sets no power cap",
+      "status": "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) passed the Council on final reading on 2026-12-01, covers a portable device of up to 1,200 W AC, and is not law until Mayoral approval and congressional review",
       "page_url": "https://pluginsolarhub.org/state-legality/district-of-columbia/",
       "file": "/data/states/district-of-columbia.json"
     },
@@ -209,7 +209,7 @@
     {
       "slug": "nevada",
       "state": "Nevada",
-      "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
+      "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-12",
       "page_url": "https://pluginsolarhub.org/state-legality/nevada/",
       "file": "/data/states/nevada.json"
     },
@@ -244,7 +244,7 @@
     {
       "slug": "north-carolina",
       "state": "North Carolina",
-      "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
+      "status": "general interconnection rules apply; no plug-in-specific statute; H1129 (Balcony Solar.) filed 2026-04-29 and referred to the House Rules Committee 2026-04-30 (not law)",
       "page_url": "https://pluginsolarhub.org/state-legality/north-carolina/",
       "file": "/data/states/north-carolina.json"
     },
