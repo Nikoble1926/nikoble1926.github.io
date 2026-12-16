@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "colorado",
   "status": "Legal — signed (eff. 12 Aug 2026)",
   "status_badge_verbatim": "Legal — signed (eff. 12 Aug 2026)",
-  "avg_rate_cents": 15,
+  "avg_rate_cents": 18,
   "main_utilities": [
     "Xcel Energy"
   ],

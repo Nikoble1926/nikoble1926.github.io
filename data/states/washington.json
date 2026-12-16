@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-07-02",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -11,8 +11,8 @@
   "state": "Washington",
   "slug": "washington",
   "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
-  "status_badge_verbatim": "Low rates, gray area",
-  "avg_rate_cents": 11,
+  "status_badge_verbatim": "Below US average, gray area",
+  "avg_rate_cents": 15,
   "main_utilities": [],
   "page_url": "https://pluginsolarhub.org/state-legality/washington/",
   "last_reviewed": "2026-06-14",

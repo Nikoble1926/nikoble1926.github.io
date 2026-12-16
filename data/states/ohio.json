@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "ohio",
   "status": "general interconnection rules apply; HB 755 pending in the House Energy Committee, not reported out (not law)",
   "status_badge_verbatim": "Gray area",
-  "avg_rate_cents": 16,
+  "avg_rate_cents": 19,
   "main_utilities": [
     "FirstEnergy"
   ],

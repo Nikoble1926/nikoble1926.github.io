@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "north-carolina",
   "status": "general interconnection rules apply; no plug-in-specific statute; H1129 (Balcony Solar.) filed 2026-04-29 and referred to the House Rules Committee 2026-04-30 (not law)",
   "status_badge_verbatim": "Gray area",
-  "avg_rate_cents": 14,
+  "avg_rate_cents": 15,
   "main_utilities": [
     "Duke Energy"
   ],

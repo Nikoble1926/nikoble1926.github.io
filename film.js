@@ -49,8 +49,8 @@ window.miniCalc=function(){
   var w=+wEl.value,s=+sEl.value;
   document.getElementById('wout').textContent=w+'W';
   document.getElementById('sout').textContent=sunTxt[s];
-  /* US model: ~1.3 kWh per W per year x exposure, valued at ~16 cents/kWh national average */
-  var kwh=w*1.3*sunMul[s],save=Math.round(kwh*0.16);
+  /* US model: ~1.3 kWh per W per year x exposure, valued at 18 cents/kWh: U.S. residential average, EIA EPM Table 5.6.A, September 2026 data, read 16 December 2026, rounded */
+  var kwh=w*1.3*sunMul[s],save=Math.round(kwh*0.18);
   document.getElementById('save').textContent='$'+save;
   var t=document.getElementById('save10');
   if(t)t.textContent='≈ $'+(Math.round(save*10/100)*100).toLocaleString('en-US')+'+ over 10 years';

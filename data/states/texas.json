@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-07-02",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "texas",
   "status": "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
   "status_badge_verbatim": "Gray area",
-  "avg_rate_cents": 15,
+  "avg_rate_cents": 16,
   "main_utilities": [],
   "page_url": "https://pluginsolarhub.org/state-legality/texas/",
   "last_reviewed": "2026-06-14",

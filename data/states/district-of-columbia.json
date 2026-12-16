@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "district-of-columbia",
   "status": "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) passed the Council on final reading on 2026-12-01, covers a portable device of up to 1,200 W AC, and is not law until Mayoral approval and congressional review",
   "status_badge_verbatim": "Passed Council — not yet law",
-  "avg_rate_cents": null,
+  "avg_rate_cents": 26,
   "main_utilities": [],
   "page_url": "https://pluginsolarhub.org/state-legality/district-of-columbia/",
   "last_reviewed": "2026-12-14",

@@ -1,6 +1,6 @@
 {
     "schema_version":  "1.0",
-    "last_updated":  "2026-12-14",
+    "last_updated":  "2026-12-16",
     "source":  "https://pluginsolarhub.org/state-legality/",
     "disclaimer":  "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
     "license":  {
@@ -14,7 +14,7 @@
                        "slug":  "alabama",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  17,
                        "main_utilities":  [
 
                                           ],
@@ -27,7 +27,7 @@
                        "slug":  "alaska",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  24,
+                       "avg_rate_cents":  28,
                        "main_utilities":  [
 
                                           ],
@@ -54,7 +54,7 @@
                        "slug":  "arkansas",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
                                               "Entergy"
                                           ],
@@ -101,7 +101,7 @@
                        "slug":  "colorado",
                        "status":  "Legal — signed (eff. 12 Aug 2026)",
                        "status_badge_verbatim":  "Legal — signed (eff. 12 Aug 2026)",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  18,
                        "main_utilities":  [
                                               "Xcel Energy"
                                           ],
@@ -160,7 +160,7 @@
                        "slug":  "connecticut",
                        "status":  "In force since 1 Oct 2026",
                        "status_badge_verbatim":  "In force since 1 Oct 2026",
-                       "avg_rate_cents":  29,
+                       "avg_rate_cents":  27,
                        "main_utilities":  [
                                               "Eversource",
                                               "United Illuminating"
@@ -202,7 +202,7 @@
                        "slug":  "delaware",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  17,
+                       "avg_rate_cents":  19,
                        "main_utilities":  [
                                               "Delmarva"
                                           ],
@@ -228,7 +228,7 @@
                        "slug":  "georgia",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  14,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
                                               "Georgia Power"
                                           ],
@@ -241,7 +241,7 @@
                        "slug":  "hawaii",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  42,
+                       "avg_rate_cents":  48,
                        "main_utilities":  [
                                               "Hawaiian Electric"
                                           ],
@@ -254,7 +254,7 @@
                        "slug":  "idaho",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  11,
+                       "avg_rate_cents":  14,
                        "main_utilities":  [
                                               "Idaho Power"
                                           ],
@@ -267,7 +267,7 @@
                        "slug":  "illinois",
                        "status":  "general interconnection rules apply; SB 3104 passed committee 9-4 and second reading, stalled 2026-05-22 under Senate Rule 3-9(a) (not law)",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  17,
+                       "avg_rate_cents":  19,
                        "main_utilities":  [
                                               "ComEd",
                                               "Ameren"
@@ -291,7 +291,7 @@
                        "slug":  "indiana",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  16,
+                       "avg_rate_cents":  17,
                        "main_utilities":  [
                                               "Duke Energy"
                                           ],
@@ -304,7 +304,7 @@
                        "slug":  "iowa",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  14,
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
                                               "Alliant Energy"
                                           ],
@@ -317,7 +317,7 @@
                        "slug":  "kansas",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  14,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
 
                                           ],
@@ -330,7 +330,7 @@
                        "slug":  "kentucky",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  14,
                        "main_utilities":  [
 
                                           ],
@@ -343,7 +343,7 @@
                        "slug":  "louisiana",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  12,
+                       "avg_rate_cents":  13,
                        "main_utilities":  [
                                               "Entergy"
                                           ],
@@ -356,7 +356,7 @@
                        "slug":  "maine",
                        "status":  "Legal — signed (eff. Jul 15, 2026)",
                        "status_badge_verbatim":  "Legal — signed (eff. Jul 15, 2026)",
-                       "avg_rate_cents":  24,
+                       "avg_rate_cents":  31,
                        "main_utilities":  [
 
                                           ],
@@ -403,7 +403,7 @@
                        "slug":  "maryland",
                        "status":  "Legal — signed",
                        "status_badge_verbatim":  "Legal — signed",
-                       "avg_rate_cents":  17,
+                       "avg_rate_cents":  22,
                        "main_utilities":  [
                                               "Pepco",
                                               "BGE"
@@ -445,7 +445,7 @@
                        "slug":  "massachusetts",
                        "status":  "general interconnection rules apply; no plug-in-specific statute yet, but H.5175 is live - passed both chambers in different forms and sits in a conference committee",
                        "status_badge_verbatim":  "Bill pending — not law",
-                       "avg_rate_cents":  30,
+                       "avg_rate_cents":  31,
                        "main_utilities":  [
 
                                           ],
@@ -467,8 +467,8 @@
                        "state":  "Michigan",
                        "slug":  "michigan",
                        "status":  "general interconnection rules apply; HB 5764 introduced 2026-03-19 and pending in the House Energy Committee (not law)",
-                       "status_badge_verbatim":  "Gray area, higher rates",
-                       "avg_rate_cents":  19,
+                       "status_badge_verbatim":  "Gray area, above US average",
+                       "avg_rate_cents":  23,
                        "main_utilities":  [
                                               "DTE",
                                               "Consumers Energy"
@@ -492,7 +492,7 @@
                        "slug":  "minnesota",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  17,
                        "main_utilities":  [
                                               "Xcel Energy"
                                           ],
@@ -505,7 +505,7 @@
                        "slug":  "mississippi",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  14,
                        "main_utilities":  [
                                               "Entergy"
                                           ],
@@ -518,7 +518,7 @@
                        "slug":  "missouri",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
                                               "Ameren"
                                           ],
@@ -531,7 +531,7 @@
                        "slug":  "montana",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
 
                                           ],
@@ -544,7 +544,7 @@
                        "slug":  "nebraska",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  12,
+                       "avg_rate_cents":  14,
                        "main_utilities":  [
 
                                           ],
@@ -557,7 +557,7 @@
                        "slug":  "nevada",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-12",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  13,
                        "main_utilities":  [
                                               "NV Energy"
                                           ],
@@ -570,7 +570,7 @@
                        "slug":  "new-hampshire",
                        "status":  "Signed — takes effect 1 Jan 2027",
                        "status_badge_verbatim":  "Signed — takes effect 1 Jan 2027",
-                       "avg_rate_cents":  24,
+                       "avg_rate_cents":  29,
                        "main_utilities":  [
                                           "Eversource",
                                           "Unitil"
@@ -619,7 +619,7 @@
                        "slug":  "new-jersey",
                        "status":  "Signed — takes effect 1 Mar 2027",
                        "status_badge_verbatim":  "Signed — takes effect 1 Mar 2027",
-                       "avg_rate_cents":  18,
+                       "avg_rate_cents":  25,
                        "main_utilities":  [
                                               "PSE\u0026G",
                                               "JCP\u0026L"
@@ -653,7 +653,7 @@
                        "slug":  "new-mexico",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  17,
                        "main_utilities":  [
 
                                           ],
@@ -666,7 +666,7 @@
                        "slug":  "new-york",
                        "status":  "Passed — delivered to the Governor",
                        "status_badge_verbatim":  "Passed — delivered to the Governor",
-                       "avg_rate_cents":  25,
+                       "avg_rate_cents":  28,
                        "main_utilities":  [
                                               "Con Edison",
                                               "National Grid",
@@ -701,7 +701,7 @@
                        "slug":  "north-carolina",
                        "status":  "general interconnection rules apply; no plug-in-specific statute; H1129 (Balcony Solar.) filed 2026-04-29 and referred to the House Rules Committee 2026-04-30 (not law)",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  14,
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
                                               "Duke Energy"
                                           ],
@@ -724,7 +724,7 @@
                        "slug":  "north-dakota",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  12,
+                       "avg_rate_cents":  14,
                        "main_utilities":  [
                                               "Xcel Energy"
                                           ],
@@ -737,7 +737,7 @@
                        "slug":  "ohio",
                        "status":  "general interconnection rules apply; HB 755 pending in the House Energy Committee, not reported out (not law)",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  16,
+                       "avg_rate_cents":  19,
                        "main_utilities":  [
                                               "FirstEnergy"
                                           ],
@@ -760,7 +760,7 @@
                        "slug":  "oklahoma",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
 
                                           ],
@@ -773,7 +773,7 @@
                        "slug":  "oregon",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
 
                                           ],
@@ -786,7 +786,7 @@
                        "slug":  "pennsylvania",
                        "status":  "general interconnection rules apply; no plug-in-specific statute; HB 1971 was referred to committee in October 2025 and has not moved since",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  18,
+                       "avg_rate_cents":  22,
                        "main_utilities":  [
 
                                           ],
@@ -809,7 +809,7 @@
                        "slug":  "rhode-island",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  29,
+                       "avg_rate_cents":  30,
                        "main_utilities":  [
 
                                           ],
@@ -822,7 +822,7 @@
                        "slug":  "south-carolina",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  17,
                        "main_utilities":  [
                                               "Duke Energy",
                                               "Dominion Energy"
@@ -836,7 +836,7 @@
                        "slug":  "south-dakota",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  13,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
                                               "Xcel Energy"
                                           ],
@@ -862,7 +862,7 @@
                        "slug":  "texas",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
 
                                           ],
@@ -875,7 +875,7 @@
                        "slug":  "utah",
                        "status":  "Legal — signed (HB 340)",
                        "status_badge_verbatim":  "Legal — signed (HB 340)",
-                       "avg_rate_cents":  11,
+                       "avg_rate_cents":  13,
                        "main_utilities":  [
 
                                           ],
@@ -916,7 +916,7 @@
                        "slug":  "vermont",
                        "status":  "Legal — signed (eff. Jul 1, 2026)",
                        "status_badge_verbatim":  "Legal — signed (eff. Jul 1, 2026)",
-                       "avg_rate_cents":  21,
+                       "avg_rate_cents":  25,
                        "main_utilities":  [
                                               "Green Mountain Power"
                                           ],
@@ -950,7 +950,7 @@
                        "slug":  "virginia",
                        "status":  "Signed — takes effect 1 Jan 2027",
                        "status_badge_verbatim":  "Signed — takes effect 1 Jan 2027",
-                       "avg_rate_cents":  14,
+                       "avg_rate_cents":  18,
                        "main_utilities":  [
                                               "Dominion Energy"
                                           ],
@@ -1013,8 +1013,8 @@
                        "state":  "Washington",
                        "slug":  "washington",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
-                       "status_badge_verbatim":  "Low rates, gray area",
-                       "avg_rate_cents":  11,
+                       "status_badge_verbatim":  "Below US average, gray area",
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
 
                                           ],
@@ -1027,7 +1027,7 @@
                        "slug":  "west-virginia",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  15,
+                       "avg_rate_cents":  16,
                        "main_utilities":  [
 
                                           ],
@@ -1040,7 +1040,7 @@
                        "slug":  "wisconsin",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  17,
+                       "avg_rate_cents":  19,
                        "main_utilities":  [
                                               "Alliant Energy",
                                               "We Energies"
@@ -1054,7 +1054,7 @@
                        "slug":  "wyoming",
                        "status":  "general interconnection rules apply; no plug-in-specific statute as of 2026-06",
                        "status_badge_verbatim":  "Gray area - check utility",
-                       "avg_rate_cents":  12,
+                       "avg_rate_cents":  15,
                        "main_utilities":  [
                                               "Rocky Mountain Power"
                                           ],
@@ -1067,7 +1067,7 @@
                        "slug":  "district-of-columbia",
                        "status":  "general interconnection rules apply; no plug-in-specific statute; B26-0602 (GRID Amendment Act of 2026) passed the Council on final reading on 2026-12-01, covers a portable device of up to 1,200 W AC, and is not law until Mayoral approval and congressional review",
                        "status_badge_verbatim":  "Passed Council — not yet law",
-                       "avg_rate_cents":  null,
+                       "avg_rate_cents":  26,
                        "main_utilities":  [
 
                                           ],

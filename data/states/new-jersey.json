@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-10-07",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "new-jersey",
   "status": "Signed — takes effect 1 Mar 2027",
   "status_badge_verbatim": "Signed — takes effect 1 Mar 2027",
-  "avg_rate_cents": 18,
+  "avg_rate_cents": 25,
   "main_utilities": [
     "PSE&G",
     "JCP&L"

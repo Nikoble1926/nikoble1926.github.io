@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_updated": "2026-08-23",
+  "last_updated": "2026-12-16",
   "source": "https://pluginsolarhub.org/state-legality/",
   "disclaimer": "Informational, not legal advice. Plug-in solar law evolves fast; verify with your utility and state authority.",
   "license": {
@@ -12,7 +12,7 @@
   "slug": "illinois",
   "status": "general interconnection rules apply; SB 3104 passed committee 9-4 and second reading, stalled 2026-05-22 under Senate Rule 3-9(a) (not law)",
   "status_badge_verbatim": "Gray area",
-  "avg_rate_cents": 17,
+  "avg_rate_cents": 19,
   "main_utilities": [
     "ComEd",
     "Ameren"
