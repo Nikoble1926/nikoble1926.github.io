@@ -74,6 +74,19 @@
 <tr><td><code>legislation.effective_delayed</code></td><td>array &#124; <em>absent</em></td><td><strong>Optional.</strong> Present only where parts of an act commence later than the act itself. Each entry has <code>date</code>, <code>provision</code> (the statutory citation) and <code>summary</code>. <code>effective</code> remains the date the act itself takes effect &mdash; it is never the date of a delayed subsection.</td></tr>
 <tr><td><code>legislation.watt_tiers</code></td><td>array &#124; <em>absent</em></td><td><strong>Optional.</strong> Present only where a state sets more than one threshold, or where we have confirmed from the statute what the cap actually measures. Each entry has <code>max_watts</code>, <code>basis</code> (what the watts are measured at &mdash; e.g. output to the grid, AC inverter output, export capacity), <code>provision</code> and <code>effect</code>. <code>max_watts</code> at the top level is unchanged and still carries the headline cap.</td></tr>
 </tbody></table>
+<h3 style="margin-top:24px">Fields in per-state files only</h3>
+<p>Each <code>/data/states/&lt;slug&gt;.json</code> carries that state&rsquo;s record from <code>/data/plug-in-solar-laws.json</code> unchanged, plus the inherited top-level keys. Some per-state files also carry the provenance fields below. They exist <strong>only</strong> in the per-state files, not in the master file. Every other key has the same value in both, and a check runs before each deploy to keep it that way.</p>
+<table><caption class="sr-only">Per-state-only fields</caption><thead><tr><th scope="col">Field</th><th scope="col">Type</th><th scope="col">Description</th></tr></thead><tbody>
+<tr><td><code>source_file</code></td><td>string</td><td>Path of the master file the record comes from (always <code>/data/plug-in-solar-laws.json</code>).</td></tr>
+<tr><td><code>legislation.source_url_type</code></td><td>string</td><td>What kind of source <code>legislation.source_url</code> is, e.g. enacted text or an official bill-status page.</td></tr>
+<tr><td><code>legislation.verified_against_primary</code></td><td>object</td><td>Our check of the record against the primary source: <code>date</code> (YYYY-MM-DD) and the arrays <code>confirmed</code>, <code>corrected</code> and, where present, <code>added</code>.</td></tr>
+<tr><td><code>legislation.effective_note</code></td><td>string</td><td>How the act states its effective date, where that needs explaining.</td></tr>
+<tr><td><code>legislation.short_title_verbatim</code></td><td>string</td><td>The act&rsquo;s short title, as written in it.</td></tr>
+<tr><td><code>legislation.source_url_secondary</code></td><td>string (URL)</td><td>A secondary (non-primary) source we also read.</td></tr>
+<tr><td><code>main_utilities_source</code></td><td>string (URL)</td><td>Source for <code>main_utilities</code>.</td></tr>
+<tr><td><code>main_utilities_source_name</code></td><td>string</td><td>Name of that source.</td></tr>
+<tr><td><code>main_utilities_verified</code></td><td>string (YYYY-MM-DD)</td><td>Date <code>main_utilities</code> was checked against that source.</td></tr>
+</tbody></table>
 
 <h2 style="margin-top:32px">Example usage</h2>
 

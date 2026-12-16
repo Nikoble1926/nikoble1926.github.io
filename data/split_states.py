@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# DO NOT RUN: per-state files are hand-maintained since Aug 2026; running this overwrites verification fields.
 """Split /data/plug-in-solar-laws.json into per-state JSON files.
 
 Each /data/states/<slug>.json carries the full state record plus the

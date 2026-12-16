@@ -37,7 +37,7 @@
       "source_url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf",
       "verified": "2026-08-03",
       "mechanism": "definitional",
-      "note": "The certification sits inside the definition of 'plug-in photovoltaic device' at 30 V.S.A. § 201(9), not in a prohibition. A device without UL 3700 or equivalent is not a plug-in photovoltaic device under the Act, so it does not receive the § 256 exemptions and falls back to section 248, an interconnection agreement and Public Utility Commission jurisdiction. Act 149 (S.202) was signed 16 June 2026 and Sec. 6 sets a single effective date of 1 July 2026 for the whole act - there is no split commencement, checked because Virginia's legislation.effective and certification_requirement.effective differ by six months."
+      "note": "The certification sits inside the definition of 'plug-in photovoltaic device' at 30 V.S.A. § 201(9), not in a prohibition. A device without UL 3700 or equivalent is not a plug-in photovoltaic device under the Act, so it does not receive the § 256 exemptions and falls back to section 248, an interconnection agreement and Public Utility Commission jurisdiction. Act 149 (S.202) signed 16 June 2026; Sec. 6 sets one effective date, 1 July 2026, for the whole act - checked because Virginia's legislation.effective and certification_requirement.effective differ by six months."
     }
   },
   "source_file": "/data/plug-in-solar-laws.json"

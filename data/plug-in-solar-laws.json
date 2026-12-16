@@ -358,7 +358,8 @@
                        "status_badge_verbatim":  "Legal — signed (eff. Jul 15, 2026)",
                        "avg_rate_cents":  31,
                        "main_utilities":  [
-
+                                              "Central Maine Power",
+                                              "Versant Power"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/maine/",
                        "last_reviewed":  "2026-08-01",
@@ -877,7 +878,7 @@
                        "status_badge_verbatim":  "Legal — signed (HB 340)",
                        "avg_rate_cents":  13,
                        "main_utilities":  [
-
+                                              "Rocky Mountain Power"
                                           ],
                        "page_url":  "https://pluginsolarhub.org/state-legality/utah/",
                        "last_reviewed":  "2026-08-01",
