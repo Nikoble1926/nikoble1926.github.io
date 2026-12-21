@@ -215,3 +215,5 @@ LESSON (cost us a full round): a standby draft does NOT inherit corrections
 made after it was written. The act's name was fixed against the bill text on
 25 August; this template, written in July, never learned it. Before shipping
 ANY standby file, diff it against what the live pages say today.
+
+21 Dec 2026: ny-signed-READY.html and ny-pitch-READY.txt removed from this folder (copies in D:\solarhub-work\bak\g32_20261221_194222\_drafts\). New York's A9111C was vetoed by the Governor on 19 December 2026 (Veto Memo 168); there is no signing to ship.
